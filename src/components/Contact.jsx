@@ -13,7 +13,7 @@ function Contact() {
           <div className="contact-icon">📧</div>
           <h2>Email</h2>
           <p>Let's connect through email</p>
-          <a href="sravyaakula165@gmail.com">
+          <a href="mailto:sravyaakula165@gmail.com">
             sravyaakula165@gmail.com
           </a>
         </div>
@@ -31,21 +31,18 @@ function Contact() {
           </a>
         </div>
 
-        
-<div className="contact-card">
-  <div className="contact-icon">🔗</div>
-  <h2>LinkedIn</h2>
-  <p>Connect with me professionally</p>
-
-  <a
-    href="https://www.linkedin.com/in/sravya-akula-306825383/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Visit LinkedIn
-  </a>
-</div>
-
+        <div className="contact-card">
+          <div className="contact-icon">🔗</div>
+          <h2>LinkedIn</h2>
+          <p>Connect with me professionally</p>
+          <a
+            href="https://www.linkedin.com/in/sravya-akula-306825383/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit LinkedIn
+          </a>
+        </div>
       </div>
     </section>
   );
